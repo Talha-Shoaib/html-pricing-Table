@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html{
+        background-color:#d9a78a
+      }
+      body {
+        font-family: "Sono", sans-serif;
+      }
+      .pricing-container {
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .pricing-plan {
+        background-color: #fadccb;
+        padding: 40px;
+        border: 5px solid #F5C9B0;
+        border-radius: 20px;
+        margin: 10px;
+        max-width: 250px;
+        min-width: 200px;
+        flex: 1;
+        height: 450px;
+        box-shadow: 0px 4px 15px rgb(106, 95, 95);
+        align-items: space-between;
+      }
+     .plan-title {
+      font-size: 50px;
+      font-weight: bold;
+      color:#40a028;  
+    }
+     .plan-price {
+      font-size: 24px;
+      font-weight: bold;
+     }
+    .plan-features {
+      list-style-type: none;
+      
+     }
+     .plan-title, .plan-price, .plan-features {
+      padding: 5px;
+     }
+    ul > li{
+      padding: 20px;
+    }
+    .plan-button {
+      color: whitesmoke;
+      padding: 20px;
+      font-size: 22px;
+      border-radius: 25px;
+      background-color: #F97A00;
+      border: 2px solid #C75D2C;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .plan-button:hover {
+      background-color:#C75D2C;
+    }
+    .plan-button:active {
+      transform: scale(0.95);
+      transition: 0px 2px 4px rgba(0,0,0,0.2)
+    }
+    
+ 
+      /* Hint: What can you do with a media query and flexbox? */
+      @media (max-width: 1250px) {
+      .pricing-container {
+        flex-direction: column;
+        height: 100%;
+      }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="pricing-container">
+      <div class="pricing-plan">
+        <div class="plan-title">Basic</div>
+        <div class="plan-price">$11.99/month</div>
+        <ul class="plan-features">
+          <li>✔️ 10GB Storage</li>
+          <li>✔️ 1 User</li>
+          <li>🚫 Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Standard</div>
+        <div class="plan-price">$19.99/month</div>
+        <ul class="plan-features">
+          <li>✔️ 50GB Storage</li>
+          <li>✔️ 5 Users</li>
+          <li>🔵 Phone &amp; Email Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Premium</div>
+        <div class="plan-price">$49.99/month</div>
+        <ul class="plan-features">
+          <li>✔️ 100GB Storage</li>
+          <li>✔️ 10 Users</li>
+          <li>💎 24/7 Support</li>
+        </ul>
+       <button class="plan-button">Sign Up</button>
+      </div>
+    </div>
+  </body>
+</html>
